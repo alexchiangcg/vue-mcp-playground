@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* v4 的 token -> 直接變 utilities */
+@theme {
+  --font-sans: "微軟正黑體", "Noto Sans TC", system-ui, -apple-system, Arial, sans-serif;
+  --color-brand-500: oklch(0.65 0.16 258);
+  --radius-5xl: 1.25rem;
+}
+
+:root { --card-radius: 12px; } /* 純 CSS 變數，非 utilities */
+
+html, body, #app { height: 100%; }
