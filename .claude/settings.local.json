@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(lsof:*)",
+      "Read(//Users/athena/Library/**)",
+      "Bash(cat:*)",
+      "Bash(python3:*)",
+      "Bash(npx:*)",
+      "Read(//Users/athena/**)",
+      "Bash(curl:*)",
+      "Bash(xargs cat:*)",
+      "Bash(npm run test:unit:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
